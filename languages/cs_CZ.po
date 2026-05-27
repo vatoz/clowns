@@ -1,0 +1,663 @@
+# Copyright (C) 2026 Vašek + Claude
+# This file is distributed under the same license as the Prague has clowns theme.
+msgid ""
+msgstr ""
+"Project-Id-Version: Prague has clowns 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/prague-has-clowns\n"
+"POT-Creation-Date: 2026-05-27T20:13:29+00:00\n"
+"PO-Revision-Date: 2026-05-27 22:24+0200\n"
+"Last-Translator: Vašek + Claude <>\n"
+"Language-Team: Czech <cs@li.org>\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+"X-Domain: phc\n"
+
+#. Theme Name of the theme
+#: style.css inc/patterns.php:16
+msgid "Prague has clowns"
+msgstr "Prague has clowns"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://clowns.cz"
+msgstr "https://clowns.cz"
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Classic WP theme for Prague has clowns — a platform for modern clowning. "
+"Built around the V1B \"halftone loud\" direction with chunky display type, "
+"cream paper, chartreuse halftone, and electric purple/vermilion accents. "
+"Block editor for post content. Polylang ready. Custom post types: Show, "
+"Course, Guest."
+msgstr ""
+"Klasické WP téma pro Prague has clowns — platformu pro moderní klaunství. "
+"Postaveno na směru V1B \"halftone loud\" má  výrazné  display písma, krémový "
+"papír, chartrézový rastr a akcenty elektrické fialové a vermiliónu. Blokový "
+"editor pro obsah příspěvků. Připraveno pro Polylang. Vlastní typy příspěvků: "
+"Představení, Kurz, Host."
+
+#. Author of the theme
+#: style.css
+msgid "Vašek + Claude"
+msgstr "Vašek + Claude"
+
+#: archive-phc_course.php:7
+msgid "workshops"
+msgstr "workshopy"
+
+#: archive-phc_course.php:7
+msgid "regular courses"
+msgstr "běžné kurzy"
+
+#: archive-phc_course.php:8
+msgid "Learn the clownery"
+msgstr "Uč se klaunovat"
+
+#: archive-phc_course.php:9
+msgid ""
+"Clownery in the spirit of Philippe Gaulier. Failure as a creative principle."
+msgstr "Clownérie v duchu Philippa Gaulier. Selhání jako kreativní princip."
+
+#: archive-phc_course.php:31 front-page.php:98
+msgid "full"
+msgstr "plné"
+
+#: archive-phc_course.php:31
+msgid "waitlist"
+msgstr "čekací listina"
+
+#: archive-phc_course.php:45
+msgid "start"
+msgstr "začátek"
+
+#: archive-phc_course.php:45 front-page.php:92
+msgid "TBA"
+msgstr "Zatím řeká na zveřejnení"
+
+#: archive-phc_course.php:47 front-page.php:101 single-phc_course.php:40
+#: single-phc_course.php:42
+msgid "waiting list"
+msgstr "čekací listina"
+
+#: archive-phc_course.php:47 single-phc_course.php:40
+msgid "apply now"
+msgstr "přihlaste se"
+
+#: archive-phc_course.php:49 front-page.php:103
+msgid "detail"
+msgstr "detail"
+
+#: archive-phc_course.php:55
+msgid "No active courses."
+msgstr "Žádný aktivní kurz."
+
+#: archive-phc_show.php:6 single-phc_show.php:13
+msgid "shows"
+msgstr "představení"
+
+#: archive-phc_show.php:6
+msgid "upcoming &amp; recent"
+msgstr "nadcházející a nedávné"
+
+#: archive-phc_show.php:7
+msgid "Shows."
+msgstr "Představení"
+
+#: archive-phc_show.php:8
+msgid ""
+"Curated evenings, guest solo performances, open mic nights, and member "
+"performances."
+msgstr ""
+"Komponované večery, vystoupení hostujících sólistů, večery s open mic a "
+"vystoupení členů."
+
+#: archive-phc_show.php:26 front-page.php:51
+msgid "next"
+msgstr "další"
+
+#: archive-phc_show.php:27 front-page.php:53 patterns/cta-strip.php:13
+#: single-phc_show.php:34
+msgid "tickets"
+msgstr "vstupenky"
+
+#: archive-phc_show.php:33 front-page.php:60
+msgid "No scheduled shows"
+msgstr "Žádná naplánovaná představení"
+
+#: footer.php:11
+msgid "made on stages"
+msgstr "děláno na prknech"
+
+#: footer.php:12
+msgid "made in stages"
+msgstr "děláno postupně"
+
+#: front-page.php:8 patterns/hero-halftone.php:14
+msgid "A COLLECTION OF STUPIDITY"
+msgstr "A COLLECTION OF STUPIDITY"
+
+#: front-page.php:11
+msgid ""
+"Platform for contemporary clowning, physical comedy, and performative "
+"experiments. Performances & regular classes."
+msgstr ""
+"Platforma pro moderní klaunské umění, fyzickou komedii a performativní "
+"experimenty. Představení a pravidelné kurzy."
+
+#: front-page.php:22 header.php:21 inc/cpt.php:16 inc/cpt.php:21
+msgid "Shows"
+msgstr "Představení"
+
+#: front-page.php:23
+msgid "all shows"
+msgstr "všechna představení"
+
+#: front-page.php:68
+msgid "Courses &amp; workshops"
+msgstr "Workshopy a kurzy"
+
+#: front-page.php:69
+msgid "everything"
+msgstr "vše"
+
+#: front-page.php:87
+msgid "open"
+msgstr "otevřené"
+
+#: front-page.php:101
+msgid "sign up"
+msgstr "přihlaste se"
+
+#: front-page.php:110
+msgid "No active courses. Add them in admin → Courses."
+msgstr ""
+
+#: front-page.php:117
+msgid "who we are"
+msgstr "kdo jsme?"
+
+#. translators: %s: name of Philippe Gaulier's school, wrapped in a colored span.
+#: front-page.php:122
+#, php-format
+msgid "Inspired by the scene around the %s school."
+msgstr "Inspirováno scénou okolo školy %s."
+
+#: front-page.php:123
+msgid "Philippe Gaulier"
+msgstr "Philippe Gauliera"
+
+#: front-page.php:128
+msgid ""
+"inspired by Stamptown · Lost Cabaret · Dr. Brown · Trygve Wakenshaw · Red "
+"Bastard · Spymonkey."
+msgstr ""
+
+#: front-page.php:130
+msgid "An open space for experimentation, humor, and failure."
+msgstr ""
+
+#: front-page.php:131
+msgid "the whole story"
+msgstr "celý příběh"
+
+#: front-page.php:138
+msgid "from past nights"
+msgstr "z předešlých událostí"
+
+#: front-page.php:148 patterns/newsletter.php:11
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: front-page.php:149
+msgid "Top 5 things monthly. No spam."
+msgstr "Maximálně 5 mailů měsíčně. Bez spamu."
+
+#: front-page.php:152 patterns/newsletter.php:15
+msgid "join"
+msgstr "přidejte se"
+
+#: front-page.php:157
+msgid "Support us"
+msgstr "Podpořte nás"
+
+#: front-page.php:158
+msgid "Non-profit. Money goes into promotion and creation."
+msgstr "Neziskové. Peníze jdou na promo a tvorbu."
+
+#: header.php:22 inc/cpt.php:47 inc/cpt.php:52
+msgid "Courses"
+msgstr "Kurzy"
+
+#: header.php:23
+msgid "About"
+msgstr "O nás"
+
+#: header.php:24
+msgid "Blog"
+msgstr "Blog"
+
+#: header.php:26
+msgid "Support"
+msgstr "Podpora"
+
+#: inc/cpt.php:17
+msgid "Show"
+msgstr "Představení"
+
+#: inc/cpt.php:18
+msgid "New show"
+msgstr "Nové představení"
+
+#: inc/cpt.php:19
+msgid "Edit show"
+msgstr "Upravit představení"
+
+#: inc/cpt.php:20
+msgid "All shows"
+msgstr "Všechna představení"
+
+#: inc/cpt.php:48
+msgid "Course"
+msgstr "Kurz"
+
+#: inc/cpt.php:49
+msgid "New course"
+msgstr "Nový kurz"
+
+#: inc/cpt.php:50
+msgid "Edit course"
+msgstr "Upravit kurz"
+
+#: inc/cpt.php:51
+msgid "All courses"
+msgstr "Všechny kurzy"
+
+#: inc/cpt.php:71 inc/cpt.php:76
+msgid "Guests"
+msgstr "Hosté"
+
+#: inc/cpt.php:72
+msgid "Guest"
+msgstr "Host"
+
+#: inc/cpt.php:73
+msgid "New guest"
+msgstr "Nový host"
+
+#: inc/cpt.php:74
+msgid "Edit guest"
+msgstr "Upravit hosta"
+
+#: inc/cpt.php:75
+msgid "All guests"
+msgstr "Všichni hosté"
+
+#: inc/cpt.php:123
+msgid "Show details"
+msgstr "Detaily představení"
+
+#: inc/cpt.php:124
+msgid "Course details"
+msgstr "Detaily kurzu"
+
+#: inc/cpt.php:125
+msgid "Guest details"
+msgstr "Detaily hosta"
+
+#. Template Name of the theme
+msgid "About · soubor · hosti"
+msgstr "O nás · soubor · hosté"
+
+#: page-about.php:16
+msgid "prague"
+msgstr "praha"
+
+#: page-about.php:17
+msgid "Prague"
+msgstr "Praha"
+
+#: page-about.php:17
+msgid "has"
+msgstr "má"
+
+#: page-about.php:17
+msgid "clowns"
+msgstr "klauny"
+
+#: page-about.php:18
+msgid ""
+"Platform for modern clownery and alternative comedy. An open space for "
+"experimentation, humor, and failure—which here becomes a creative principle."
+msgstr ""
+
+#: page-about.php:24 patterns/manifesto.php:14
+msgid "Failure as a method"
+msgstr ""
+
+#: page-about.php:25
+msgid ""
+"Inspired by the scene around Philippe Gaulier’s school. Stamptown, Idiots "
+"LA, Lost Cabaret. Humor that takes risks and sometimes falls flat on its "
+"face."
+msgstr ""
+
+#: page-about.php:29 patterns/manifesto.php:19
+msgid "Open space"
+msgstr ""
+
+#: page-about.php:30
+msgid ""
+"A regular platform for original work. Local and international. Experiments "
+"welcome, polished products not."
+msgstr ""
+
+#: page-about.php:34 patterns/manifesto.php:24
+msgid "Non-profit"
+msgstr ""
+
+#: page-about.php:35
+msgid ""
+"Revenue from shows and courses goes primarily into promotion and creation. "
+"Registered association, transparent account, annual report available, "
+"everything WIP."
+msgstr ""
+
+#: page-about.php:43
+msgid "gang of directors"
+msgstr "Vedení skupiyn"
+
+#: page-about.php:44
+msgid "The idiots."
+msgstr ""
+
+#: page-about.php:46
+msgid "contact"
+msgstr "kontakt"
+
+#: page-about.php:87
+#, fuzzy
+#| msgid "Guests"
+msgid "guests"
+msgstr "Hosté"
+
+#: page-about.php:88
+msgid "current &amp; past"
+msgstr ""
+
+#: page-about.php:90
+msgid "International"
+msgstr ""
+
+#: page-about.php:90
+msgid "idiots."
+msgstr ""
+
+#: page-about.php:93
+msgid ""
+"Thanks to our connections in Gaulier’s circle, we bring both established "
+"artists and emerging performers to Prague."
+msgstr ""
+
+#: patterns/cta-strip.php
+msgctxt "Pattern title"
+msgid "CTA strip · ticket / apply"
+msgstr "CTA pruh · vstupenka / přihlášení"
+
+#: patterns/cta-strip.php
+msgctxt "Pattern description"
+msgid ""
+"Inverted dark strip with price + button. Used under hero on show / course "
+"pages."
+msgstr ""
+"Invertovaný tmavý pruh s cenou a tlačítkem. Používá se pod hero sekcí na "
+"stránkách představení a kurzů."
+
+#: patterns/cta-strip.php:16 single-phc_show.php:37
+msgid "buy tickets"
+msgstr ""
+
+#: patterns/hero-halftone.php
+msgctxt "Pattern title"
+msgid "Hero · halftone masthead"
+msgstr "Hero · rastrová hlavička"
+
+#: patterns/hero-halftone.php
+msgctxt "Pattern description"
+msgid "Big halftone-anchored masthead with chunky display title."
+msgstr "Velká hlavička s rastrovým pozadím a výrazným display nadpisem."
+
+#: patterns/hero-halftone.php:15
+msgid "PRAGUE HAS CLOWNS."
+msgstr ""
+
+#: patterns/hero-halftone.php:16
+msgid ""
+"Platform for contemporary clowning, physical comedy, and performative "
+"experiments."
+msgstr ""
+
+#: patterns/manifesto.php
+msgctxt "Pattern title"
+msgid "Manifesto · three columns"
+msgstr "Manifest · tři sloupce"
+
+#: patterns/manifesto.php
+msgctxt "Pattern description"
+msgid "Three numbered manifesto columns used on About."
+msgstr "Tři číslované sloupce manifestu používané na stránce O nás."
+
+#: patterns/manifesto.php:15
+msgid ""
+"Inspired by the scene around Philippe Gaulier’s school. Humor that takes "
+"risks and sometimes falls flat on its face."
+msgstr ""
+
+#: patterns/manifesto.php:20
+msgid ""
+"A regular platform for original work. Experiments welcome, polished products "
+"not."
+msgstr ""
+
+#: patterns/manifesto.php:25
+msgid "Revenue goes primarily into promotion and creation."
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern title"
+msgid "Newsletter signup"
+msgstr "Přihlášení k newsletteru"
+
+#: patterns/newsletter.php
+msgctxt "Pattern description"
+msgid "Simple newsletter signup card."
+msgstr "Jednoduchá karta pro přihlášení k newsletteru."
+
+#: patterns/newsletter.php:12
+msgid "max 2 mails per month | no funny busines"
+msgstr "max 2 maily měsíčně | žádné kejkle"
+
+#: single-phc_course.php:16
+#, fuzzy
+#| msgid "Courses"
+msgid "courses"
+msgstr "Kurzy"
+
+#: single-phc_course.php:22
+msgid "workshop · regular course"
+msgstr "workshop · kurz"
+
+#. translators: %1 : signed, %1 capacity
+#: single-phc_course.php:30
+msgid "full · waitlist"
+msgstr "plné · čekací listina"
+
+#. translators: %1 : signed, %1 capacity
+#: single-phc_course.php:30
+#, php-format
+msgid "%1$d / %2$d seats"
+msgstr ""
+
+#: single-phc_course.php:39 single-phc_course.php:42
+msgid "application form"
+msgstr ""
+
+#: single-phc_show.php:34
+msgid "partner"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr "Inkoust"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink soft"
+msgstr "Inkoust světlý"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink faint"
+msgstr "Inkoust jemný"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper · cream"
+msgstr "Papír · krémový"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper · deeper"
+msgstr "Papír · tmavší"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Vermilion"
+msgstr "Vermilión"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Halftone green"
+msgstr "Rastrová zelená"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Green dark"
+msgstr "Tmavá zelená"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Electric purple"
+msgstr "Elektrická fialová"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Purple dark"
+msgstr "Tmavá fialová"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Highlight"
+msgstr "Zvýraznění"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Display · Bungee Inline"
+msgstr "Display · Bungee Inline"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Mono · VT323"
+msgstr "Mono · VT323"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Body · Patrick Hand"
+msgstr "Text · Patrick Hand"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XS"
+msgstr "XS"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Malé"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Body"
+msgstr "Základní"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Velké"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XL"
+msgstr "XL"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XXL"
+msgstr "XXL"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr "Obrovské"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Mega"
+msgstr "Mega"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr "1"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr "2"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr "3"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr "4"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr "5"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr "6"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr "7"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "8"
+msgstr "8"
+
+#~ msgid "↗ all shows"
+#~ msgstr "↗ všechna představení"

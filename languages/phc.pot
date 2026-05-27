@@ -1,0 +1,634 @@
+# Copyright (C) 2026 Vašek + Claude
+# This file is distributed under the same license as the Prague has clowns theme.
+msgid ""
+msgstr ""
+"Project-Id-Version: Prague has clowns 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/prague-has-clowns\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-27T20:13:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: phc\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/patterns.php:16
+msgid "Prague has clowns"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://clowns.cz"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Classic WP theme for Prague has clowns — a platform for modern clowning. Built around the V1B \"halftone loud\" direction with chunky display type, cream paper, chartreuse halftone, and electric purple/vermilion accents. Block editor for post content. Polylang ready. Custom post types: Show, Course, Guest."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Vašek + Claude"
+msgstr ""
+
+#: archive-phc_course.php:7
+msgid "workshops"
+msgstr ""
+
+#: archive-phc_course.php:7
+msgid "regular courses"
+msgstr ""
+
+#: archive-phc_course.php:8
+msgid "Learn the clownery"
+msgstr ""
+
+#: archive-phc_course.php:9
+msgid "Clownery in the spirit of Philippe Gaulier. Failure as a creative principle."
+msgstr ""
+
+#: archive-phc_course.php:31
+#: front-page.php:98
+msgid "full"
+msgstr ""
+
+#: archive-phc_course.php:31
+msgid "waitlist"
+msgstr ""
+
+#: archive-phc_course.php:45
+msgid "start"
+msgstr ""
+
+#: archive-phc_course.php:45
+#: front-page.php:92
+msgid "TBA"
+msgstr ""
+
+#: archive-phc_course.php:47
+#: front-page.php:101
+#: single-phc_course.php:40
+#: single-phc_course.php:42
+msgid "waiting list"
+msgstr ""
+
+#: archive-phc_course.php:47
+#: single-phc_course.php:40
+msgid "apply now"
+msgstr ""
+
+#: archive-phc_course.php:49
+#: front-page.php:103
+msgid "detail"
+msgstr ""
+
+#: archive-phc_course.php:55
+msgid "No active courses."
+msgstr ""
+
+#: archive-phc_show.php:6
+#: single-phc_show.php:13
+msgid "shows"
+msgstr ""
+
+#: archive-phc_show.php:6
+msgid "upcoming &amp; recent"
+msgstr ""
+
+#: archive-phc_show.php:7
+msgid "Shows."
+msgstr ""
+
+#: archive-phc_show.php:8
+msgid "Curated evenings, guest solo performances, open mic nights, and member performances."
+msgstr ""
+
+#: archive-phc_show.php:26
+#: front-page.php:51
+msgid "next"
+msgstr ""
+
+#: archive-phc_show.php:27
+#: front-page.php:53
+#: patterns/cta-strip.php:13
+#: single-phc_show.php:34
+msgid "tickets"
+msgstr ""
+
+#: archive-phc_show.php:33
+#: front-page.php:60
+msgid "No scheduled shows"
+msgstr ""
+
+#: footer.php:11
+msgid "made on stages"
+msgstr ""
+
+#: footer.php:12
+msgid "made in stages"
+msgstr ""
+
+#: front-page.php:8
+#: patterns/hero-halftone.php:14
+msgid "A COLLECTION OF STUPIDITY"
+msgstr ""
+
+#: front-page.php:11
+msgid "Platform for contemporary clowning, physical comedy, and performative experiments. Performances & regular classes."
+msgstr ""
+
+#: front-page.php:22
+#: header.php:21
+#: inc/cpt.php:16
+#: inc/cpt.php:21
+msgid "Shows"
+msgstr ""
+
+#: front-page.php:23
+msgid "all shows"
+msgstr ""
+
+#: front-page.php:68
+msgid "Courses &amp; workshops"
+msgstr ""
+
+#: front-page.php:69
+msgid "everything"
+msgstr ""
+
+#: front-page.php:87
+msgid "open"
+msgstr ""
+
+#: front-page.php:101
+msgid "sign up"
+msgstr ""
+
+#: front-page.php:110
+msgid "No active courses. Add them in admin → Courses."
+msgstr ""
+
+#: front-page.php:117
+msgid "who we are"
+msgstr ""
+
+#. translators: %s: name of Philippe Gaulier's school, wrapped in a colored span.
+#: front-page.php:122
+#, php-format
+msgid "Inspired by the scene around the %s school."
+msgstr ""
+
+#: front-page.php:123
+msgid "Philippe Gaulier"
+msgstr ""
+
+#: front-page.php:130
+msgid "An open space for experimentation, humor, and failure."
+msgstr ""
+
+#: front-page.php:131
+msgid "the whole story"
+msgstr ""
+
+#: front-page.php:138
+msgid "from past nights"
+msgstr ""
+
+#: front-page.php:148
+#: patterns/newsletter.php:11
+msgid "Newsletter"
+msgstr ""
+
+#: front-page.php:149
+msgid "Top 5 things monthly. No spam."
+msgstr ""
+
+#: front-page.php:152
+#: patterns/newsletter.php:15
+msgid "join"
+msgstr ""
+
+#: front-page.php:157
+msgid "Support us"
+msgstr ""
+
+#: front-page.php:158
+msgid "Non-profit. Money goes into promotion and creation."
+msgstr ""
+
+#: header.php:22
+#: inc/cpt.php:47
+#: inc/cpt.php:52
+msgid "Courses"
+msgstr ""
+
+#: header.php:23
+msgid "About"
+msgstr ""
+
+#: header.php:24
+msgid "Blog"
+msgstr ""
+
+#: header.php:26
+msgid "Support"
+msgstr ""
+
+#: inc/cpt.php:17
+msgid "Show"
+msgstr ""
+
+#: inc/cpt.php:18
+msgid "New show"
+msgstr ""
+
+#: inc/cpt.php:19
+msgid "Edit show"
+msgstr ""
+
+#: inc/cpt.php:20
+msgid "All shows"
+msgstr ""
+
+#: inc/cpt.php:48
+msgid "Course"
+msgstr ""
+
+#: inc/cpt.php:49
+msgid "New course"
+msgstr ""
+
+#: inc/cpt.php:50
+msgid "Edit course"
+msgstr ""
+
+#: inc/cpt.php:51
+msgid "All courses"
+msgstr ""
+
+#: inc/cpt.php:71
+#: inc/cpt.php:76
+msgid "Guests"
+msgstr ""
+
+#: inc/cpt.php:72
+msgid "Guest"
+msgstr ""
+
+#: inc/cpt.php:73
+msgid "New guest"
+msgstr ""
+
+#: inc/cpt.php:74
+msgid "Edit guest"
+msgstr ""
+
+#: inc/cpt.php:75
+msgid "All guests"
+msgstr ""
+
+#: inc/cpt.php:123
+msgid "Show details"
+msgstr ""
+
+#: inc/cpt.php:124
+msgid "Course details"
+msgstr ""
+
+#: inc/cpt.php:125
+msgid "Guest details"
+msgstr ""
+
+#. Template Name of the theme
+msgid "About · soubor · hosti"
+msgstr ""
+
+#: page-about.php:16
+msgid "prague"
+msgstr ""
+
+#: page-about.php:17
+msgid "Prague"
+msgstr ""
+
+#: page-about.php:17
+msgid "has"
+msgstr ""
+
+#: page-about.php:17
+msgid "clowns"
+msgstr ""
+
+#: page-about.php:18
+msgid "Platform for modern clownery and alternative comedy. An open space for experimentation, humor, and failure—which here becomes a creative principle."
+msgstr ""
+
+#: page-about.php:24
+#: patterns/manifesto.php:14
+msgid "Failure as a method"
+msgstr ""
+
+#: page-about.php:25
+msgid "Inspired by the scene around Philippe Gaulier’s school. Stamptown, Idiots LA, Lost Cabaret. Humor that takes risks and sometimes falls flat on its face."
+msgstr ""
+
+#: page-about.php:29
+#: patterns/manifesto.php:19
+msgid "Open space"
+msgstr ""
+
+#: page-about.php:30
+msgid "A regular platform for original work. Local and international. Experiments welcome, polished products not."
+msgstr ""
+
+#: page-about.php:34
+#: patterns/manifesto.php:24
+msgid "Non-profit"
+msgstr ""
+
+#: page-about.php:35
+msgid "Revenue from shows and courses goes primarily into promotion and creation. Registered association, transparent account, annual report available, everything WIP."
+msgstr ""
+
+#: page-about.php:43
+msgid "gang of directors"
+msgstr ""
+
+#: page-about.php:44
+msgid "The idiots."
+msgstr ""
+
+#: page-about.php:46
+msgid "contact"
+msgstr ""
+
+#: page-about.php:87
+msgid "guests"
+msgstr ""
+
+#: page-about.php:88
+msgid "current &amp; past"
+msgstr ""
+
+#: page-about.php:90
+msgid "International"
+msgstr ""
+
+#: page-about.php:90
+msgid "idiots."
+msgstr ""
+
+#: page-about.php:93
+msgid "Thanks to our connections in Gaulier’s circle, we bring both established artists and emerging performers to Prague."
+msgstr ""
+
+#: patterns/cta-strip.php
+msgctxt "Pattern title"
+msgid "CTA strip · ticket / apply"
+msgstr ""
+
+#: patterns/cta-strip.php
+msgctxt "Pattern description"
+msgid "Inverted dark strip with price + button. Used under hero on show / course pages."
+msgstr ""
+
+#: patterns/cta-strip.php:16
+#: single-phc_show.php:37
+msgid "buy tickets"
+msgstr ""
+
+#: patterns/hero-halftone.php
+msgctxt "Pattern title"
+msgid "Hero · halftone masthead"
+msgstr ""
+
+#: patterns/hero-halftone.php
+msgctxt "Pattern description"
+msgid "Big halftone-anchored masthead with chunky display title."
+msgstr ""
+
+#: patterns/hero-halftone.php:15
+msgid "PRAGUE HAS CLOWNS."
+msgstr ""
+
+#: patterns/hero-halftone.php:16
+msgid "Platform for contemporary clowning, physical comedy, and performative experiments."
+msgstr ""
+
+#: patterns/manifesto.php
+msgctxt "Pattern title"
+msgid "Manifesto · three columns"
+msgstr ""
+
+#: patterns/manifesto.php
+msgctxt "Pattern description"
+msgid "Three numbered manifesto columns used on About."
+msgstr ""
+
+#: patterns/manifesto.php:15
+msgid "Inspired by the scene around Philippe Gaulier’s school. Humor that takes risks and sometimes falls flat on its face."
+msgstr ""
+
+#: patterns/manifesto.php:20
+msgid "A regular platform for original work. Experiments welcome, polished products not."
+msgstr ""
+
+#: patterns/manifesto.php:25
+msgid "Revenue goes primarily into promotion and creation."
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern title"
+msgid "Newsletter signup"
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern description"
+msgid "Simple newsletter signup card."
+msgstr ""
+
+#: patterns/newsletter.php:12
+msgid "max 2 mails per month | no funny busines"
+msgstr ""
+
+#: single-phc_course.php:16
+msgid "courses"
+msgstr ""
+
+#: single-phc_course.php:22
+msgid "workshop · regular course"
+msgstr ""
+
+#. translators: %1 : signed, %1 capacity
+#: single-phc_course.php:30
+msgid "full · waitlist"
+msgstr ""
+
+#. translators: %1 : signed, %1 capacity
+#: single-phc_course.php:30
+#, php-format
+msgid "%1$d / %2$d seats"
+msgstr ""
+
+#: single-phc_course.php:39
+#: single-phc_course.php:42
+msgid "application form"
+msgstr ""
+
+#: single-phc_show.php:34
+msgid "partner"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink soft"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink faint"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper · cream"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper · deeper"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Vermilion"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Halftone green"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Green dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Electric purple"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Purple dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Highlight"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Display · Bungee Inline"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Mono · VT323"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Body · Patrick Hand"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Body"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XXL"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Mega"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "8"
+msgstr ""

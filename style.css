@@ -1,0 +1,14 @@
+/*
+Theme Name: Prague has clowns
+Theme URI: https://clowns.cz
+Author: Vašek + Claude
+Description: Classic WP theme for Prague has clowns — a platform for modern clowning. Built around the V1B "halftone loud" direction with chunky display type, cream paper, chartreuse halftone, and electric purple/vermilion accents. Block editor for post content. Polylang ready. Custom post types: Show, Course, Guest.
+Version: 0.1.0
+Requires at least: 6.5
+Tested up to: 6.6
+Requires PHP: 7.4
+Text Domain: phc
+Tags: custom-colors, custom-menu, theme-options, translation-ready, block-styles, wide-blocks
+*/
+
+/* Styling lives in theme.json (tokens) + assets/css/theme.css (utilities). */
