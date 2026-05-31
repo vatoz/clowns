@@ -66,7 +66,7 @@
 		<span class="phc-halftone" aria-hidden="true" style="position:absolute;top:-60px;left:-40px;width:280px;height:280px;opacity:0.45;z-index:0"><span style="--phc-halftone-color:var(--phc-purple)"></span></span>
 		<div class="phc-twin__head">
 			<h2 class="phc-twin__title"><?php echo wp_kses_post( __( 'Courses &amp; workshops', 'phc' ) ); ?></h2>
-			<a class="phc-label" style="color:var(--phc-purple)" href="<?php echo esc_url( get_post_type_archive_link( 'phc_course' ) ); ?>">↗ <?php esc_html_e( 'everything', 'phc' ); ?></a>
+			<a class="phc-label" style="color:var(--phc-purple)" href="<?php echo esc_url( get_post_type_archive_link( 'phc_course' ) ); ?>">↗ <?php esc_html_e( 'learning', 'phc' ); ?></a>
 		</div>
 
 		<?php

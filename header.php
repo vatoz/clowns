@@ -20,7 +20,9 @@
 	<nav class="phc-nav" aria-label="Primary">
 		<a href="<?php echo esc_url( get_post_type_archive_link( 'phc_show' ) ); ?>" class="<?php echo is_post_type_archive('phc_show') || is_singular('phc_show') ? 'is-current' : ''; ?>"><?php esc_html_e( 'Shows', 'phc' ); ?></a>
 		<a href="<?php echo esc_url( get_post_type_archive_link( 'phc_course' ) ); ?>" class="<?php echo is_post_type_archive('phc_course') || is_singular('phc_course') ? 'is-current' : ''; ?>"><?php esc_html_e( 'Courses', 'phc' ); ?></a>
-		<a href="<?php echo esc_url( home_url( '/about' ) ); ?>"><?php esc_html_e( 'About', 'phc' ); ?></a>
+
+		<a href="<?php 
+		echo  get_locale()=='cs_CZ'? esc_url( home_url( '/about' ) ):esc_url( home_url( '/about-us' ) )  ; ?>"><?php esc_html_e( 'About', 'phc' ); ?></a>
 		<a href="<?php echo esc_url( home_url( '/blog' ) ); ?>"><?php esc_html_e( 'Blog', 'phc' ); ?></a>
 		<!-- phc-donate-start
 		<a href="<?php echo esc_url( home_url( '/support' ) ); ?>"><?php esc_html_e( 'Support', 'phc' ); ?></a>
@@ -30,6 +32,7 @@
 		<?php else : ?>
 			<span class="phc-langs">CZ · EN</span>
 		<?php endif; ?>
+		
 	</nav>
 	<button class="phc-header__menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
 </header>

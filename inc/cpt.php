@@ -205,6 +205,6 @@ add_action( 'pre_get_posts', function ( $q ) {
 		$q->set( 'meta_key', '_phc_show_date' );
 		$q->set( 'orderby',  'meta_value' );
 		$q->set( 'order',    'ASC' );
-		$q->set( 'meta_query', [ [ 'key' => '_phc_show_date', 'value' => current_time( 'Y-m-d' ), 'compare' => '>=', 'type' => 'DATE' ] ] );
+		//$q->set( 'meta_query', [ [ 'key' => '_phc_show_date', 'value' => current_time( 'Y-m-d' ), 'compare' => '>=', 'type' => 'DATE' ] ] );
 	}
 } );
